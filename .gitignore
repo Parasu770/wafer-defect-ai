@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/
+*.pkl
+*.h5
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+outputs/experiments/
+outputs/yield_prediction/
+
+.DS_Store
+.env

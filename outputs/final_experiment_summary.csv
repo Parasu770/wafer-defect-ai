@@ -1,0 +1,4 @@
+experiment_name,model_name,loss_name,augmentation,image_size,batch_size,epochs,learning_rate,weight_decay,best_epoch,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,rank,status
+convnext_tiny_baseline_v1,convnext_tiny,weighted_crossentropy,False,224,16,5,0.0001,0.0001,5,0.9607,0.8374,0.9606,0.8412,3,baseline
+convnext_tiny_focal_v1,convnext_tiny,focal_loss,True,224,16,5,0.00005,0.0001,3,0.9778,0.8870,0.9774,0.8825,1,best_current
+swinv2_tiny_focal_v1,swinv2_tiny_window8_256,focal_loss,True,256,8,5,0.00005,0.0001,unknown,0.9778,0.8718,0.9770,0.8774,2,comparison

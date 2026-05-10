@@ -1,0 +1,5 @@
+experiment_name,model_name,loss_name,augmentation,image_size,batch_size,epochs,lr,weight_decay,best_epoch,val_accuracy,val_macro_f1,output_dir,model,loss,test_accuracy,test_macro_f1,status
+convnext_tiny_focal_v1,convnext_tiny,focal_loss,True,224.0,16.0,5.0,5e-05,0.0001,3.0,0.9778,0.887,outputs\experiments\convnext_tiny_focal_v1,,,,,
+convnext_tiny_focal_v1,,,True,,,,,,,,,,convnext_tiny,focal,0.9774120186562848,0.8825189834127304,
+swinv2_tiny_focal_v1,,,True,,,,,,,0.9777580757073472,0.8717675361942486,,swinv2_tiny_window8_256,focal,,,trained
+swinv2_tiny_focal_v1,,,True,,,,,,,,,,swinv2_tiny_window8_256,focal,0.9770265582237984,0.8774236551035042,evaluated
